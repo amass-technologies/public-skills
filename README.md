@@ -33,6 +33,7 @@ Task-scoped skills that run over the [Amass MCP server](https://amass.tech/mcp),
 | [`kol-paper-trial-triangulator`](skills/kol-paper-trial-triangulator) | Takes a KOL plus a context query and returns that author's most-relevant papers, each triangulated to the clinical trial it reports, as a trust-tagged engagement-dossier workbook. |
 | [`orcid-record-self-verify`](skills/orcid-record-self-verify) | Self-audits your own ORCID-linked publication record for integrity — retractions, below-peer-review journals, and trial linkage — before a grant, tenure, or promotion submission. |
 | [`submission-evidence-assembler`](skills/submission-evidence-assembler) | Assembles a citation-auditable, Module-2.5-style evidence narrative for a drug asset — every pivotal Phase-3 trial and the papers that describe it — as a `.docx` narrative plus an `.xlsx` trial×paper matrix. |
+| [`conjecture-probe`](skills/conjecture-probe) | Takes the pasted text of one Claude Conjecture, resolves its cited references in BiomedCore, searches BiomedCore, GeneCore, PatentCore and TrialCore for prior work the page does not cite, and writes a perspective brief: a novelty, evidence and importance verdict, the cited and uncited work, what would settle the claim, and an auditable search log. |
 
 ### Monitoring skills
 
@@ -53,6 +54,7 @@ Each MCP showcase skill and each monitoring skill has a validated example in the
 | `kol-paper-trial-triangulator` | <https://amass.tech/skills/kol-paper-trial-triangulator> |
 | `orcid-record-self-verify` | <https://amass.tech/skills/orcid-record-self-verify> |
 | `submission-evidence-assembler` | <https://amass.tech/skills/submission-evidence-assembler> |
+| `conjecture-probe` | <https://amass.tech/skills/conjecture-probe> |
 | `amass-watchlist-monitor` | <https://amass.tech/skills/amass-watchlist-monitor> |
 | `amass-landscape-monitor` | <https://amass.tech/skills/amass-landscape-monitor> |
 
@@ -76,4 +78,4 @@ The `amass-api` skill needs an Amass API key for direct HTTP calls, and so does 
 export AMASS_API_KEY=amass_…   # add to ~/.zshrc or ~/.bashrc to persist
 ```
 
-The `amass-biomedical-evidence-scout` skill and the five MCP showcase skills run entirely over the [Amass MCP server](https://amass.tech/mcp) — connect it in your agent and no key export is needed. `amass-landscape-monitor`, and `amass-watchlist-monitor` by default, run over the MCP server too; both also need a place to run Python (code execution in Claude chat, or a shell in Cowork and Claude Code).
+The `amass-biomedical-evidence-scout` skill and the MCP showcase skills run entirely over the [Amass MCP server](https://amass.tech/mcp) — connect it in your agent and no key export is needed. `amass-landscape-monitor`, and `amass-watchlist-monitor` by default, run over the MCP server too; both also need a place to run Python (code execution in Claude chat, or a shell in Cowork and Claude Code).
